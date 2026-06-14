@@ -1,7 +1,8 @@
 import fitz
 import requests
+import os
 
-API_KEY = "AQ.Ab8RN6LLCCm2gvVO5cS4vQI4NfObvhQxK4u3cEGQLe9z4q2yhw"
+API_KEY = os.environ.get("GEMINI_API_KEY", "")
 MODELO = "gemini-2.5-flash"
 
 
@@ -31,7 +32,7 @@ Curriculo:
 
     resposta = requests.post(
         url,
-        json={"contents": [{"parts": [{"text": prompt}]}]}
+        json={{"contents": [{{"parts": [{{"text": prompt}}]}}]}}
     )
 
     resultado = resposta.json()
