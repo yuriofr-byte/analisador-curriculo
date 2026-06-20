@@ -1,0 +1,4 @@
+# Dependências principais
+PyMuPDF==1.24.12
+requests==2.31.0
+google-generativeai==0.4.0

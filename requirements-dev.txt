@@ -1,0 +1,10 @@
+# Dependências de Desenvolvimento
+
+# Dependências principais
+-r requirements.txt
+
+# Dependências de teste
+pytest==9.1.1
+pytest-mock==3.15.1
+pytest-cov==4.1.0
+
