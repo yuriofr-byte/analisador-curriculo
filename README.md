@@ -1,32 +1,32 @@
-# 🤖 Analisador de Currículos com IA
+# Analisador de Curriculos com IA
 
 Ferramenta automatizada que analisa currículos em PDF usando Inteligência Artificial (Google Gemini) e fornece feedback detalhado para ajudar profissionais a melhorarem o seu perfil.
 
-## 🎯 Funcionalidades
+## Funcionalidades
 
-- 📄 Lê qualquer currículo em formato PDF
-- 🤖 Analisa o conteúdo com IA (Google Gemini 2.5 Flash)
-- ⭐ Gera uma pontuação de 0 a 10
-- 💪 Identifica os 3 principais pontos fortes
-- 🔧 Aponta as 3 principais áreas de melhoria
-- 💡 Sugere melhorias concretas e acionáveis
-- 🎓 Recomenda áreas profissionais adequadas
+- Lê qualquer currículo em formato PDF
+- Analisa o conteúdo com IA (Google Gemini 2.5 Flash)
+- Gera uma pontuação de 0 a 10
+- Identifica os 3 principais pontos fortes
+- Aponta as 3 principais áreas de melhoria
+- Sugere melhorias concretas e acionáveis
+- Recomenda áreas profissionais adequadas
 
-## 🛠️ Tecnologias Utilizadas
+## Tecnologias Utilizadas
 
-- **Python 3.13+** - Linguagem de programação
-- **PyMuPDF** - Leitura e extração de texto de PDFs
-- **Requests** - Chamadas HTTP para a API
-- **Google Gemini AI** - Análise inteligente de currículos
-- **Pytest** - Framework de testes automatizados
-- **pytest-mock** - Mocking para testes
+- Python 3.13+ - Linguagem de programação
+- PyMuPDF - Leitura e extração de texto de PDFs
+- Requests - Chamadas HTTP para a API
+- Google Gemini AI - Análise inteligente de currículos
+- Pytest - Framework de testes automatizados
+- pytest-mock - Mocking para testes
 
-## 📋 Requisitos
+## Requisitos
 
 - Python 3.10+
-- Chave da API Google Gemini (gratuita em [Google AI Studio](https://aistudio.google.com/apikey))
+- Chave da API Google Gemini (gratuita em Google AI Studio)
 
-## 🚀 Instalação
+## Instalacao
 
 ### 1. Clone o repositório
 
@@ -63,7 +63,7 @@ Ou crie um arquivo `.env` na raiz do projeto:
 GEMINI_API_KEY=sua-chave-aqui
 ```
 
-## 💻 Como Usar
+## Como Usar
 
 ### Executar a análise
 
@@ -108,7 +108,7 @@ A ferramenta fornecerá um relatório detalhado com:
    - Arquiteto de Software
 ```
 
-## ✅ Testes
+## Testes
 
 ### Executar todos os testes
 
@@ -125,15 +125,15 @@ pytest test_main.py --cov=analisador --cov-report=html
 
 ### Testes disponíveis
 
-- **5 testes** - Leitura de PDFs
-- **8 testes** - Análise com IA
-- **2 testes** - Integração completa
+- 5 testes - Leitura de PDFs
+- 8 testes - Análise com IA
+- 2 testes - Integração completa
 
-**Total: 15 testes** ✅
+Total: 15 testes
 
-Veja [TESTES.md](TESTES.md) para mais detalhes.
+Veja TESTES.md para mais detalhes.
 
-## 📂 Estrutura do Projeto
+## Estrutura do Projeto
 
 ```
 analisador-curriculo/
@@ -149,7 +149,7 @@ analisador-curriculo/
 └── .venv/                 # Ambiente virtual Python
 ```
 
-## 🔧 Desenvolvimento
+## Desenvolvimento
 
 ### Instalar dependências de desenvolvimento
 
@@ -169,14 +169,14 @@ pytest test_main.py -vv --tb=short
 pytest test_main.py --cov=analisador
 ```
 
-## ⚠️ Limitações e Considerações
+## Limitacoes e Consideracoes
 
 - A análise depende da qualidade do texto extraído do PDF
 - PDFs com imagens ou texto em imagens não serão analisados
 - Requer conexão com a internet para acessar a API Gemini
 - Existe um limite de requisições da API Gemini (verifique sua conta)
 
-## 🐛 Troubleshooting
+## Troubleshooting
 
 ### Erro: "Chave da API não configurada"
 
@@ -200,20 +200,20 @@ ls -la /path/to/file.pdf
 dir C:\path\to\file.pdf
 ```
 
-## 📝 Licença
+## Licenca
 
 Este projeto é de código aberto e disponível sob a licença MIT.
 
-## 👤 Autor
+## Autor
 
-Feito por **Yuri Franca**
-- GitHub: [@yuriofr-byte](https://github.com/yuriofr-byte)
+Feito por Yuri Franca
+- GitHub: @yuriofr-byte
 - E-mail: yuri@email.com
 
-## 🤝 Contribuições
+## Contribuicoes
 
 Contribuições são bem-vindas! Abra uma issue ou envie um pull request.
 
-## 📞 Suporte
+## Suporte
 
-Se encontrar problemas, abra uma [issue](https://github.com/yuriofr-byte/analisador-curriculo/issues) no repositório.
+Se encontrar problemas, abra uma issue no repositório.
